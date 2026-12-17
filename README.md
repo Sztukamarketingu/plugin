@@ -11,7 +11,20 @@ Plugin do Claude (Claude Code i Claude Desktop / Cowork) dla kursantów kursu �
    /plugin install sztuka-marketingu@sztuka-marketingu
    ```
    W Claude Desktop / claude.ai: Dostosuj → Pluginy → Dodaj marketplace → `Sztukamarketingu/plugin`, potem zainstaluj „AI w biznesie i marketingu”.
-3. Połącz plugin z bazą wiedzy kursu (tak samo w każdej aplikacji Claude):
+3. **Włącz automatyczne aktualizacje.** Claude Code sam aktualizuje tylko oficjalne wtyczki Anthropic. Bez tego kroku zostaniesz na wersji z dnia instalacji. Wklej w rozmowie z Claude Code:
+   > Włącz automatyczną aktualizację wtyczki sztuka-marketingu: w ~/.claude/settings.json w extraKnownMarketplaces przy sztuka-marketingu ustaw "autoUpdate": true (jeśli tego wpisu nie ma, dodaj go ze źródłem git https://github.com/Sztukamarketingu/plugin.git)
+
+   Możesz też to zrobić ręcznie: w terminalu `claude` → `/plugin` → Marketplaces → `sztuka-marketingu` → Enable auto-update. Wpis w ustawieniach wygląda tak:
+   ```json
+   "extraKnownMarketplaces": {
+     "sztuka-marketingu": {
+       "source": { "source": "git", "url": "https://github.com/Sztukamarketingu/plugin.git" },
+       "autoUpdate": true
+     }
+   }
+   ```
+   Nowa wersja wczytuje się przy kolejnym uruchomieniu Claude. Aktualizacja od razu, bez czekania: `claude plugin marketplace update sztuka-marketingu`, potem `claude plugin update sztuka-marketingu@sztuka-marketingu`.
+4. Połącz plugin z bazą wiedzy kursu (tak samo w każdej aplikacji Claude):
    - **Claude Desktop / Cowork / claude.ai**: w ustawieniach pluginu, zakładka Connectors, przy serwerze `baza` kliknij **Connect**.
    - **Claude Code**: wpisz `/mcp`, wybierz `baza` i uruchom logowanie.
    Otworzy się **panel programu** (`panel.sztukamarketingu.pl`). Jeśli jesteś w nim zalogowany / zalogowana, wystarczy kliknąć **„Zezwól”**. Jeśli nie – wpisz **adres e-mail z zapisu**, dostaniesz mail z **6-cyfrowym kodem** (działa 15 minut), wpisz go i kliknij „Zezwól”. Wrócisz do Claude już połączony / połączona. Dostęp można w każdej chwili cofnąć.
@@ -36,6 +49,12 @@ Plugin współpracuje z **panelem programu** (`https://panel.sztukamarketingu.pl
 - Na początku rozmowy agent pyta serwer, **co dalej** (wynik quizu, następny krok).
 - Po każdym kroku strategii wysyła do panelu **same statusy** elementów (gotowe / w trakcie / brak) – treść plików firmy zostaje u Ciebie.
 - **Pakiety wiedzy:** strategia jest otwarta od razu; kolejne pakiety otwierają się po jej ukończeniu. **Dodatki** (od 0.3.1: Networking, Pulpit firmy) to osobne umiejętności – wiedza i skill – włączane w panelu niezależnie od strategii. `/pakiet` pokazuje, co masz.
+
+## Plan sklepu (od wersji 0.8.0)
+
+Dla właścicieli sklepów, którzy mają w panelu plan skalowania sklepu. Otwórz pusty folder sklepu i napisz **`wczytaj plan`**. Wtyczka pobierze plan z panelu, zada 7 krótkich pytań i pomoże wybrać 3 pierwsze działania. Potem napisz **„zróbmy to działanie”**: dostaniesz gotowe teksty i pomoc przy wprowadzeniu zmiany. Claude zachowuje kopię starego tekstu i pyta o zgodę przed każdym zapisem w sklepie.
+
+Plan nie jest widoczny? Połącz `baza` tym samym adresem e-mail, którym logujesz się do panelu. Możesz też kliknąć w panelu „Pobierz do wtyczki” i włożyć plik `plan-sklepu.json` do folderu sklepu.
 
 ## Moduł: drugi mózg firmy (od wersji 0.2.0)
 

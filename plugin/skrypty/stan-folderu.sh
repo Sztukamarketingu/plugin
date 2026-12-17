@@ -23,6 +23,12 @@ else
   echo "- Folder jest pusty (brak dokumentów o firmie)."
 fi
 
+# plan sklepu: sam fakt, bez treści
+plan_sklepu=""
+if [[ -f sklep/plan-sklepu.md ]]; then plan_sklepu="wczytany (sklep/plan-sklepu.md)"
+elif [[ -f plan-sklepu.json || -f sklep/plan-sklepu.json ]]; then plan_sklepu="plik plan-sklepu.json czeka na wczytanie"; fi
+[[ -n "$plan_sklepu" ]] && echo "- Plan sklepu: $plan_sklepu."
+
 if [[ -f .postep.json ]]; then
   echo "- Zapis postępu (.postep.json):"; head -c 2500 .postep.json; echo
 else
@@ -45,4 +51,5 @@ if [[ -d zarzad ]]; then
   teczki=$(find zarzad -maxdepth 1 -name '*.md' -exec basename {} .md \; 2>/dev/null | sort | tr '\n' ' ')
   [[ -n "$teczki" ]] && echo "- Zarząd: teczki $teczki(/zarzad – narada, /<rola> – rozmowa z dyrektorem)"
 fi
-echo "Na początku rozmowy użyj skilla start (Opiekun): inwentaryzacja, co już jest, czego brakuje do dokumentu strategicznego, następny krok."
+echo "Gdy kursant prosi o plan sklepu („wczytaj plan”, „co dalej ze sklepem”) albo o zmianę w sklepie, użyj od razu skilla plan-sklepu lub wdrozenie-sklepu, bez powitania i inwentaryzacji."
+echo "W innych przypadkach na początku rozmowy użyj skilla start (Opiekun): inwentaryzacja, co już jest, czego brakuje do dokumentu strategicznego, następny krok."
