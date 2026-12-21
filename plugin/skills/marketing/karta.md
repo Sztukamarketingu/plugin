@@ -17,7 +17,7 @@ Pozyskani klienci lub zamówienia z marketingu · koszt pozyskania (CAC) per kan
 ## Czego potrzebuje
 | Poziom | Co | Skąd |
 |---|---|---|
-| Minimum | klient i pozycjonowanie, skąd dziś przychodzą klienci, budżet | `klient-i-pozycjonowanie.md`, `liczby-firmy.md` |
+| Minimum | marka (rola, obietnica, 3 słowa), klient i pozycjonowanie, skąd dziś przychodzą klienci, budżet | `marka.md`, `klient-i-pozycjonowanie.md`, `liczby-firmy.md` |
 | Lepiej | głos marki, oferta i dowody, plan marketingowy, konkurencja | `glos-marki.md`, `oferta-i-dowody.md`, `plan-marketingowy.md`, `konkurencja.md` |
 | Pełny obraz | wyniki kanałów i kampanii, pomiar konwersji, opinie klientów | raporty reklam, analityka, karty kampanii, teczka |
 
@@ -45,7 +45,7 @@ Pod żółtym: zasięg i wpływ na sprzedaż. Pod czarnym: język oczami klienta
 | Gdy właściciel pyta… | Użyj | Procedura |
 |---|---|---|
 | „Gdzie się reklamować?” | „Karty kanałów marketingowych”, „Katalog celów i taktyk marketingowych” | „Ile wydać na marketing” |
-| „Jak ma brzmieć nasza marka?” | „Marka – czym jest”, „Archetyp marki”, „Zdanie wyróżnienia (Onliness Statement)” | moduł Marka i marketing mix |
+| „Jak ma brzmieć nasza marka?” | „Marka – czym jest”, „Archetyp marki”, „Zdanie wyróżnienia (Onliness Statement)” | moduł Marka i marketing mix (`/marka`) |
 | „Jak ułożyć ofertę i cenę w komunikacji?” | „Marketing mix (4P i 7P)”, „Formuła OFERTA”, „Trzy piętra korzyści” | „Jak ustalić lub zmienić cenę” |
 | „Plan na rok?” | „Plan marketingowy na rok”, „Diagnoza – strategia – taktyka” | „Na czym skupić się w tym kwartale” |
 | „Czemu kampania nie działa?” | „Cztery zmienne kampanii reklamowej (targetowanie, kreacja, strona lądowania, mechanika)”, „Testy A-B i wielowymiarowe” | „Czy wynik testu jest rozstrzygnięty” |

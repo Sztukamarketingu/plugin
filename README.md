@@ -92,6 +92,13 @@ Co powstanie: folder `zarzad/` z teczką każdego dyrektora (jego pamięć o Two
 
 Do panelu programu idą tylko statusy i liczby (np. „priorytety ustalone: tak”, „limit: 3”) – nigdy treść priorytetów, zadań ani imiona.
 
+## Moduł Marka i marketing mix
+
+- `/marka` – 8 krótkich kroków, które prowadzi Dyrektor marketingu: co klienci o Tobie myślą, kim jesteś w ich historii, jedna obietnica z dowodem, po czym Cię poznają, a potem 7P najważniejszej oferty (cenę liczy Dyrektor finansowy) i 1–3 zmiany do planu.
+- `/marka krok 4` albo „zróbmy głos marki” – wejście w wybrany krok. Agent powie, czego brakuje z wcześniejszych, i nie zablokuje pracy.
+
+Co powstanie: `marka.md`, `rozmowy-z-klientami.md`, gotowy `glos-marki.md`, karta 7P w `oferta-i-dowody.md`. Agent zapisuje dopiero po Twoim „tak”. Do panelu idą tylko status, liczba kroków i liczba rozmów, nigdy słowa klientów, obietnica ani ceny.
+
 ## Narzędzia do researchu (opcjonalnie)
 
 Agent bada konkurencję na prawdziwych przykładach (strony, opinie, reklamy). Działa bez dodatków, ale więcej zobaczy z:

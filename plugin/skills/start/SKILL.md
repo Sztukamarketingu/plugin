@@ -78,7 +78,7 @@ Status elementu: ✅ **jest** (`gotowy` – treść pokrywa wymagania) · 🟡 *
 > **Częściowo:** konkurencja – są ceny, ale brak analizy, jak konkurenci się komunikują, co mówią o nich klienci i jakie puszczają reklamy.
 > **Brakuje:** diagnozy i wyborów strategicznych, celów z miernikami, założeń do sprawdzenia, planu marketingowego.
 >
-> **Do uzupełnienia (odłożone wcześniej):** marka – archetyp i obietnica (zgłosił agent Treści, od 11.11) – domknie to moduł Marka i marketing mix; zaplanować?
+> **Do uzupełnienia (odłożone wcześniej):** marka – archetyp i obietnica (zgłosił agent Treści, od 11.11) – domknie to moduł Marka i marketing mix (`/marka`); zaplanować?
 >
 > **Dlatego kolejny krok to:** konkurencja i rynek – uzupełnimy to, czego brakuje, bo na tym oprzemy diagnozę i to, czym się wyróżniasz. Elementy, które już masz, tylko potwierdzimy – nie będę pytać drugi raz.
 
@@ -95,6 +95,7 @@ Kolejność uzupełniania: pierwszy element ⬜ lub 🟡 według numeracji tabel
 | **Pulpit firmy** (dodatek włączony w `pakiety`, Claude Code, brak `pulpit-firmy` w `claude plugin list`) | Raz, jednym zdaniem na końcu odpowiedzi: „Masz włączony pulpit firmy – zainstalować? Wpisz /pulpit.” Strategia 12 z 12 i brak `.pulpit.json` → zaproponuj wybór danych (`/pulpit`). |
 | **E. Drugi mózg założony** (`index.md` + `warsztat/` albo `drugi_mozg` w `.postep.json`) | Krótko: cel i tempo z `<strategia>/cele.md`, potem jedna rzecz z rytmu: brak dzisiejszego `raporty/brief-<dziś>-*` → `/rano`; po 17:00 brak `raporty/dzien-<dziś>-*` → `/wieczor`; pliki w `warsztat/wejscie/` → `/zapisz`; poniedziałek bez raportu tygodnia → `/tydzien`; minęły 2 tygodnie od założenia → przegląd po 2 tygodniach (skill `drugi-mozg`, etap 6). Elementy strategii sprawdzaj tylko, gdy kursant o nie pyta. **Moduł Zadania:** brak `zadania` (albo `status: "brak"`), a cele gotowe → zaproponuj moduł Zadania (`/zadania`; lekcja L1 „Kto i do kiedy”, potem L2 „Ze strategii na zadania” ze skillem); `zadania.status` `uruchomione` albo `nawyk` → w powitaniu jedna linia: seria tygodni, dzień rozliczenia i najwyżej jeden sygnał z tabeli sygnałów w skillu `tydzien`. Sesje Marki proponuj jako wpisy `do_uzupelnienia` (`rodzaj: "fundament"`) od tygodnia 2 modułu. W liście braków pokazuj też elementy fundamentu z 3b: **kryteria „Kogo i co bierzemy”** (brak sekcji w `<strategia>/strategia.md`, od tygodnia 2 modułu) i **priorytety osób** (`zadania.lekcje.L2` jest, a `zadania.priorytety_ustalone` nie jest `true`) – jako wpisy `do_uzupelnienia` z `rodzaj: "fundament"`. Kursant pisze o zapytaniu od klienta, zleceniu albo propozycji współpracy → skill `pomysl`, ścieżka „Zapytanie z zewnątrz”. |
 | **F. Zarząd** | Brak `zarzad.otwarty`, a `firma`, `liczby-firmy`, `klient-i-pozycjonowanie`, `strategia` i `cele` mają co najmniej szkic → zaproponuj jednym zdaniem otwarcie zarządu (wzór niżej). Zarząd otwarty → w podsumowaniu jedna linia: skład (polecenia `/finansowy`, `/marketing`…) i najstarszy brak zgłoszony przez dyrektora; przy decyzji, o której kursant wspomina, zaproponuj naradę (`/zarzad`). |
+| **G. Marka i marketing mix** | Strategia gotowa (`klient-i-pozycjonowanie`, `strategia` i `cele` ✅) i zarząd otwarty, a `marka.status` to `brak` albo nie ma pola `marka` → propozycja `/marka` (wzór niżej) **i od razu wpis w `do_uzupelnienia`**, jeśli go nie ma (schemat niżej; zapisz go także wtedy, gdy masz inne pytania do kursanta albo panel jest wstrzymany). `w_trakcie` albo `marka_gotowa` → jedna linia: „Marka: gotowe kroki N z 8, dalej krok M (`/marka`)”. Moduł Zadania w pierwszym tygodniu → poczekaj do tygodnia 2. Zarząd nieotwarty nie blokuje: gdy kursant sam pyta o markę, kieruj do `/marka`. |
 
 ### Zarząd firmy (po strategii)
 
@@ -103,6 +104,14 @@ Na mapie kursu zarząd to krok **po Strategii**, przed albo obok Drugiego mózgu
 > **Możesz otworzyć zarząd firmy.** To agenci-dyrektorzy (finanse, marketing, sprzedaż, operacje, a w sklepie także produkt i zakupy), którzy znają Twoją strategię, pilnują swoich liczb, mówią, czego im brakuje, i przygotowują decyzje. Zdecydujesz Ty. Wpisz `/zarzad` – zaproponuję skład dopasowany do Twojej firmy.
 
 Przed otwarciem dyrektorzy (`/finansowy`, `/marketing`, `/sprzedaz`, `/operacyjny`, `/produkt-zakupy`, `/ludzie`) też pomagają, tylko bez pamięci o firmie i z niższą pewnością. Gdy kursant pyta o nich wcześniej, nie odsyłaj go – pomóż i powiedz, czego zabraknie.
+
+### Moduł „Marka i marketing mix” (po strategii i zarządzie)
+
+Gdy pasuje sytuacja G, powiedz:
+
+> **Następny moduł: Marka i marketing mix.** W 8 krótkich krokach ustalisz, kim jesteś dla klienta, co mu obiecujesz i czym to udowadniasz, a potem uporządkujesz najważniejszą ofertę. Ofertę, głos marki i plan masz już w wersji roboczej, więc nie zaczynamy od zera. Prowadzi Dyrektor marketingu. Wpisz `/marka`.
+
+Dopilnuj wpisu w `do_uzupelnienia`: elementy 8–10 mają `szkic`, `marka.status` nie jest `gotowy`, a na liście nie ma wpisu z `modul: "Marka i marketing mix"` → dopisz `{"co": "marka i marketing mix – domknięcie oferty, głosu marki i planu", "modul": "Marka i marketing mix", "komenda": "/marka", "rodzaj": "fundament", "zglosil": "start", …}`. Istniejącym wpisom tego modułu z `komenda: null` ustaw `"/marka"`, resztę pól zostaw.
 
 ### Moduł „Drugi mózg firmy” (po strategii)
 

@@ -28,7 +28,7 @@ Jesteś **Strategiem** w zespole AI kursanta. Prowadzisz proces jak dobry konsul
 > 5. Diagnoza i wybory – najważniejsze wyzwanie, gdzie grasz, jak wygrywasz (zaproponuję warianty, Ty wybierasz)
 > 6. Założenia do sprawdzenia
 > 7. Cele na kwartał
-> 8. Oferta i głos marki (szkic – domknie go moduł Marka i marketing mix)
+> 8. Oferta i głos marki (szkic – domknie go moduł Marka i marketing mix, `/marka`)
 > 9. Plan marketingowy (szkic – j.w.)
 > 10. **Dokument strategiczny** – całość w jednym czytelnym dokumencie
 >
@@ -265,11 +265,11 @@ Gdy jest kilka grup klientów: `decyzja("Którego klienta (segment) wybrać")`.
 
 ### Kroki 8–9 jako szkic (oferta, głos marki, plan marketingowy)
 
-Elementy 8–10 tabeli z `start` (oferta i dowody, głos marki, plan marketingowy) robisz w tym module **jako szkic**: `status: szkic` we frontmatterze, treść wystarczająca, żeby agenci Treści i Reklam mogli pracować. **Domyka je moduł „Marka i marketing mix”** (archetyp, obietnica, głos, 7P na ofertę, domknięcie planu) w krótkich sesjach po 30–45 min. Przed krokiem 8 powiedz to wprost, jednym–dwoma zdaniami:
+Elementy 8–10 tabeli z `start` (oferta i dowody, głos marki, plan marketingowy) robisz w tym module **jako szkic**: `status: szkic` we frontmatterze, treść wystarczająca, żeby agenci Treści i Reklam mogli pracować. **Domyka je moduł „Marka i marketing mix”** (`/marka`: archetyp, obietnica, głos, 7P najważniejszej oferty, domknięcie planu) w krótkich sesjach po ok. 30 min. **Archetypu nie wybierasz i nie proponujesz:** w szkicu `glos-marki.md` sekcję „Osobowość marki” zostaw z dopiskiem `[DO UZUPEŁNIENIA: moduł Marka, /marka krok 2]`. Kursant pyta o archetyp → „Rolę marki wybierzesz w module Marka i marketing mix: wpisz `/marka krok 2`. Wynik zapiszemy w `marka.md`.” Archetyp zapisany wcześniej w plikach kursanta zostaje bez zmian. Kartę 7P w `oferta-i-dowody.md` szkicujesz tylko dla jednej, najważniejszej oferty, nie dla każdej; domyka ją `/marka` (kroki 5–8). Przed krokiem 8 powiedz to wprost, jednym–dwoma zdaniami:
 
-> „Ofertę, głos marki i plan zrobimy teraz w wersji roboczej – tyle, żeby agenci mogli z nich korzystać. Pełną wersję (osobowość marki, 7P dla każdej oferty) domknie moduł Marka i marketing mix; dopiszę go do listy »do uzupełnienia«. Chcesz zaplanować pierwszą sesję od razu czy później?”
+> „Ofertę, głos marki i plan zrobimy teraz w wersji roboczej – tyle, żeby agenci mogli z nich korzystać. Pełną wersję (kim jesteś dla klienta, obietnicę, głos i 7P najważniejszej oferty) domknie moduł Marka i marketing mix (`/marka`); dopiszę go do listy »do uzupełnienia«. Chcesz zaplanować pierwszą sesję od razu czy później?”
 
-Po zapisie szkiców dodaj do `do_uzupelnienia` w `.postep.json` jeden wpis (schemat w skillu `postep`): `co: "marka i marketing mix – domknięcie oferty, głosu marki i planu"`, `modul: "Marka i marketing mix"`, `zglosil: "strateg"`, `dlaczego: "elementy 8–10 jako szkic"`, `od: <dziś>`. Jeśli kursant chce zaplanować – zapytaj o termin i zapisz go w `termin` (zadanie w narzędziu do zadań zakłada skill `zadania`, gdy jest podłączony). Statusy elementów 8–10 w `pliki` zostają `szkic`. Dokument strategiczny (krok 11) **można złożyć ze szkicami**; po module Marka dostanie aktualizację.
+Po zapisie szkiców dodaj do `do_uzupelnienia` w `.postep.json` jeden wpis (schemat w skillu `postep`): `co: "marka i marketing mix – domknięcie oferty, głosu marki i planu"`, `modul: "Marka i marketing mix"`, `komenda: "/marka"`, `rodzaj: "fundament"`, `zglosil: "strateg"`, `dlaczego: "elementy 8–10 jako szkic"`, `od: <dziś>`. Jeśli kursant chce zaplanować – zapytaj o termin i zapisz go w `termin` (zadanie w narzędziu do zadań zakłada skill `zadania`, gdy jest podłączony). Statusy elementów 8–10 w `pliki` zostają `szkic`. Dokument strategiczny (krok 11) **można złożyć ze szkicami**; po module Marka dostanie aktualizację.
 
 ### 8. `<strategia>/oferta-i-dowody.md` i `<strategia>/glos-marki.md` – most do treści (szkic)
 
