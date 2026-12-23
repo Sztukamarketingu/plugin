@@ -1,6 +1,15 @@
 # Plugin „AI w biznesie i marketingu”
 
-Plugin do Claude (Claude Code i Claude Desktop / Cowork) dla kursantów kursu „AI w biznesie i marketingu” (Sztuka Marketingu). Etap 1: budujesz z agentem **fundament firmy** (klient, konkurencja, oferta, strategia) i **plan marketingowy**, korzystając z bazy wiedzy kursu. Etap 2: **drugi mózg firmy** – Obsidian i codzienny rytm realizacji strategii. Kolejne role (treści, reklamy, finanse) dojdą w następnych modułach.
+Plugin do Claude (Claude Code i Claude Desktop / Cowork) dla uczestników kursu „AI w biznesie i marketingu” (Sztuka Marketingu). Pracujesz w jednym folderze firmy z zespołem agentów, który korzysta z bazy wiedzy kursu:
+
+- **Strategia** – fundament firmy (klient, konkurencja, oferta, cele) i plan marketingowy.
+- **Drugi mózg firmy** – Obsidian oraz rytm dnia i tygodnia, w którym porównujesz pracę z celami.
+- **Zarząd** – agenci-dyrektorzy (finanse, marketing, sprzedaż, operacje, ludzie), którzy znają Twoją strategię i przygotowują decyzje.
+- **Zadania** – plan marketingowy rozpisany na kamienie milowe i zadania na 4 tygodnie, z jednym priorytetem na osobę.
+- **Marka i marketing mix** – obietnica z dowodem, głos marki i karta 7P najważniejszej oferty.
+- **Plan sklepu** – dla właścicieli sklepów: 3 pierwsze działania, gotowe teksty i pomoc przy wprowadzeniu zmian.
+
+Agenci Treści i Reklamy pomagają już teraz jako pomocnicy Dyrektora marketingu. Ich pełne wersje dojdą w kolejnych modułach.
 
 ## Instalacja (raz)
 
@@ -92,7 +101,7 @@ Co powstanie: folder `zarzad/` z teczką każdego dyrektora (jego pamięć o Two
 
 Do panelu programu idą tylko statusy i liczby (np. „priorytety ustalone: tak”, „limit: 3”) – nigdy treść priorytetów, zadań ani imiona.
 
-## Moduł Marka i marketing mix
+## Moduł Marka i marketing mix (od wersji 0.9.0)
 
 - `/marka` – 8 krótkich kroków, które prowadzi Dyrektor marketingu: co klienci o Tobie myślą, kim jesteś w ich historii, jedna obietnica z dowodem, po czym Cię poznają, a potem 7P najważniejszej oferty (cenę liczy Dyrektor finansowy) i 1–3 zmiany do planu.
 - `/marka krok 4` albo „zróbmy głos marki” – wejście w wybrany krok. Agent powie, czego brakuje z wcześniejszych, i nie zablokuje pracy.
@@ -109,7 +118,7 @@ Agent sam sprawdzi, co masz, i podpowie, co warto dodać. Nigdy nie prosi o has�
 
 ## Gdy coś nie działa
 
-- „Baza wiedzy niedostępna” lub błąd 401 → kliknij „Connect” przy serwerze `baza` (w Claude Code: `/mcp`) i zaloguj się ponownie (e-mail → link z maila).
+- „Baza wiedzy niedostępna” lub błąd 401 → kliknij „Connect” przy serwerze `baza` (w Claude Code: `/mcp`) i zaloguj się ponownie (e-mail → kod z maila).
 - Mail z kodem nie przyszedł → sprawdź spam; upewnij się, że to adres z zapisu na kurs; po 15 minutach poproś o nowy kod.
 - „Kod wygasł albo wyczerpano próby” → podaj e-mail jeszcze raz, przyjdzie nowy kod.
 - Plugin nie widzi folderu firmy → upewnij się, że otworzyłeś / otworzyłaś folder firmy, a nie katalog domowy.
